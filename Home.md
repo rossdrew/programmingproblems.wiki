@@ -12,8 +12,8 @@ My personal solutions for various programming problems I find. Each problem sour
 
 Some avenues for code exercise which may or be not be commitable:-
 
-[Eudyptula Challenge (Linux Kernel)](http://eudyptula-challenge.org/) 
-[Matasano Crypto Challenges](http://www.matasano.com/articles/crypto-challenges/)
+ - [Eudyptula Challenge (Linux Kernel)](http://eudyptula-challenge.org/) 
+ - [Matasano Crypto Challenges](http://www.matasano.com/articles/crypto-challenges/)
 
 ## Current Sources
 
