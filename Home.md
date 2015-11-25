@@ -1,5 +1,9 @@
 # programmingproblems
-My personal solutions for various programming problems I find. Each problem source is in it's own package with it's own README.md description. Some locations I plan to also look at are...
+My personal solutions for various programming problems I find. Each problem source is in it's own package with it's own README.md description.  
+
+## Other Avenues
+
+Problem sources I've yet to take a look at include:-
 
  - [Sphere Online Judge](http://www.spoj.com)
  - [CoderByte](http://coderbyte.com)
@@ -8,9 +12,7 @@ My personal solutions for various programming problems I find. Each problem sour
  - [InterviewCake](https://www.interviewcake.com/question/stock-price)
  - [LeetCode](https://leetcode.com)
 
-## Other Avenues
-
-Some avenues for code exercise which may or be not be commitable:-
+And some avenues which may or be not be commitable:-
 
  - [Eudyptula Challenge (Linux Kernel)](http://eudyptula-challenge.org/) 
  - [Matasano Crypto Challenges](http://www.matasano.com/articles/crypto-challenges/)
